@@ -1,0 +1,7 @@
+{
+  "name": "ppm-production-item-tracking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PPM Production Item Tracking: static page plus Vercel serverless API that holds the database key",
+  "engines": { "node": ">=18" }
+}
